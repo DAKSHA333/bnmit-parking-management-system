@@ -1,0 +1,51 @@
+body {
+    background: #f5f7fb;
+}
+
+.hero {
+    background: linear-gradient(120deg, #111827, #263348);
+    color: white;
+    border-radius: 8px;
+    padding: 60px 40px;
+}
+
+.card {
+    border: 1px solid #dbe3ef;
+    border-radius: 8px;
+}
+
+.stat-card {
+    min-height: 130px;
+}
+
+.stat-card .display-6 {
+    font-weight: 800;
+}
+
+.table th {
+    background: #f0f4f9;
+    color: #46566f;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.form-card {
+    max-width: 850px;
+}
+
+.badge-role {
+    letter-spacing: 1px;
+}
+
+.actions {
+    white-space: nowrap;
+}
